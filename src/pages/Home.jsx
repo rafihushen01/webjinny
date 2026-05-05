@@ -38,7 +38,7 @@ const Home = () => {
             </div>
             <button
               className="px-4 py-2 rounded-lg border-white/10 hover:bg-white/10 text-lg"
-              onClick={() => setOpenLogin(true)}
+              onClick={() => navigate("/register")}
             >
               Get Started
             </button>
@@ -74,7 +74,7 @@ const Home = () => {
           initial={{ y: 40, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.8 }}
-          onClick={() => setOpenLogin(true)}
+          onClick={()=>navigate("/register")}
         >
           Get Started
         </motion.button>
